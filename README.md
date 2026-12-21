@@ -77,3 +77,9 @@ Special thanks to [JetBrains](https://www.jetbrains.com/?from=BlueMap) for givin
 ## Material viewer integration
 
 This branch retains the Material Design 3 viewer and legacy world decoder while integrating official BlueMap v5.29. See [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md) for exact source and pending verification. On Windows, run `build.bat` to build the real CLI jar with the embedded viewer. `build-installer.bat` returns exit 2 because this project has no standalone Windows installer target; Worldlens packages the desktop application.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
